@@ -1,0 +1,42 @@
+body {
+  font-family: system-ui, sans-serif;
+  max-width: 700px;
+  margin: 32px auto;
+  padding: 0 16px;
+  line-height: 1.4;
+}
+header { margin-bottom: 12px; }
+#controls {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+#itemInput {
+  flex: 1;
+  padding: 8px;
+  font-size: 14px;
+}
+button {
+  padding: 8px 10px;
+  font-size: 14px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  cursor: pointer;
+}
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+#itemsList li {
+  padding: 8px;
+  border: 1px solid #eee;
+  margin-bottom: 6px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.remove-btn {
+  margin-left: 12px;
+  padding: 6px 8px;
+  font-size: 12px;
+}
